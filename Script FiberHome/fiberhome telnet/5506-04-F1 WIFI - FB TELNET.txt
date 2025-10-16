@@ -1,0 +1,9 @@
+cd onu
+set whitelist phy_addr address [serial] password null action add slot [portaslotid] pon [portaid] onu [onuID] type 5506-04-F1
+cd lan
+set wancfg slot [portaslotid] [portaid] [onuID] index 1 mode internet type route [portavlan] 0 nat enable qos disable vlanm transp tvlan dis 0 0 dsp pppoe proxy disable [Usuario] [senha] null auto entries 6 fe1 fe2 fe3 fe4 ssid1 ssid5
+apply wancfg slot [portaslotid] [portaid] [onuID]  
+apply wanbind slot [portaslotid] [portaid] [onuID]
+set wancfg  slot [portaslotid] [portaid] [onuID] index 1 ip-stack-mode ipv4 ipv6-src-type slaac prefix-src-type delegate
+set wifi_serv_wlan slot [portaslotid] pon [portaid] onu [onuID] serv_no 1 index 1 ssid enable Marques-[codCliente]-2g hide disable authmode wpa_psk encrypt_type aes wpakey belinhamel interval 0 radius_serv ipv4 null port 1812 pswd 123456 wep_length 40bit key_index 1 wep_key null null null null wapi_serv_addr 0.0.0.0 0 wifi_connect_num 0
+set wifi_serv_cfg slot [portaslotid] pon [portaid] onu [onuID] serv_no 1 wifi enable district etsi channel 0 standard 802.11bgn txpower 20 frequency 2.4ghz freq_bandwidth 20mhz/40mhz
