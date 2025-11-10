@@ -1,15 +1,21 @@
 Login
 
 LOGIN:::CTAG::UN=admin,PWD=admin;
------------------------------------------------------------------------------
+
+---
+
 Listar ONUs não autorizadas
 
 LST-UNREGONU::OLTID=10.1.10.26:CTAG::;
------------------------------------------------------------------------------
+
+---
+
 Autorizar ONU
 
 ADD-ONU::OLTID=10.1.10.26,PONID=NA-NA-2-1:CTAG::AUTHTYPE=MAC,ONUID=FHTT237de6d0,NAME=TESTE_TL1,ONUTYPE=AN5506-04-F1;
------------------------------------------------------------------------------
+
+---
+
 Configurar WAN Service (UPORT = LAN PORT e SSID = Wireless)
 
 SET-WANSERVICE::OLTID=10.1.10.26,PONID=NA-NA-2-1,AUTHTYPE=MAC,ONUID=FHTT237de6d0:CTAG::STATUS=1,MODE=2,CONNTYPE=2,VLAN=234,COS=0,QOS=2,NAT=1,IPMODE=3,PPPOEPROXY=2,PPPOEUSER=userpppoe,PPPOEPASSWD=teste,PPPOENAME=,PPPOEMODE=1,SSID=1,IPSTACKMODE=1,IP6SRCTYPE=1,IP6PREFIXSRCTYPE=0,UPNP=1;
@@ -24,11 +30,13 @@ IPSTACKMODE=1 (0：IPv4, 1：IPv4&IPv6, 2：IPv6)
 IP6SRCTYPE=1 (0：DHCPV6, 1：SLAAC)
 IP6PREFIXSRCTYPE=1 (0：delegate, 1：static)
 
-UPORT=1 - LAN1		SSID=1,2,3,4 - Rede 2.4GHz
-UPORT=2 - LAN2		SSID=5,6,7,8 - Rede 5GHz
+UPORT=1 - LAN1 SSID=1,2,3,4 - Rede 2.4GHz
+UPORT=2 - LAN2 SSID=5,6,7,8 - Rede 5GHz
 UPORT=3 - LAN3
 UPORT=4 - LAN4
------------------------------------------------------------------------------
+
+---
+
 Deletar WAN Service
 
 SET-WANSERVICE::OLTID=10.1.10.26,PONID=NA-NA-2-1,ONUIDTYPE=MAC,ONUID=FHTT94f28fb8:CTAG::STATUS=2,MODE=2,CONNTYPE=2,VLAN=234,COS=0,UPORT=1;
@@ -38,7 +46,9 @@ SET-WANSERVICE::OLTID=10.1.10.26,PONID=NA-NA-2-1,ONUIDTYPE=MAC,ONUID=FHTT94f28fb
 SET-WANSERVICE::OLTID=10.1.10.26,PONID=NA-NA-2-1,ONUIDTYPE=MAC,ONUID=FHTT94f28fb8:CTAG::STATUS=2,MODE=2,CONNTYPE=2,VLAN=234,COS=1,UPORT=1;
 
 SET-WANSERVICE::OLTID=10.1.10.26,PONID=NA-NA-2-1,ONUIDTYPE=MAC,ONUID=FHTT94f28fb8:CTAG::STATUS=2,MODE=2,CONNTYPE=2,VLAN=234,COS=1,UPORT=2;
------------------------------------------------------------------------------
+
+---
+
 Configurar Wi-fi
 
 Rede 2.4GHz
@@ -58,24 +68,22 @@ MODIFY-WIFISERVICE::OLTID=10.1.10.26,PONID=NA-NA-2-1,ONUIDTYPE=MAC,ONUID=FHTT94f
 WILESS-STANDARD=802.11a: FREQUENCY-BANDWIDTH somente 20MHZ
 WILESS-STANDARD=802.11an: FREQUENCY-BANDWIDTH pode ser 20/40MHZ
 WILESS-STANDARD=802.11ac: FREQUENCY-BANDWIDTH pode ser 20MHZ ou 40MHZ ou 80MHZ (não aceita 20/40MHZ)
------------------------------------------------------------------------------
+
 Alterar senha de acesso Web
 
 CFG-WEBADMINISTRATOR::OLTID=10.1.10.26,PONID=NA-NA-2-1,AUTHTYPE=MAC,ONUID=FHTT237de6d0:CTAG::WEBUSERNAME=admin,WEBPASSWORD=a25fsewf5d8s)-sns,GROUP=Admin;
------------------------------------------------------------------------------
 
 Desautorizar ONU
 
 DEL-ONU::OLTID=10.1.10.26,PONID=NA-NA-2-1:CTAG::ONUIDTYPE=MAC,ONUID=FHTT237de6d0;
------------------------------------------------------------------------------
 Restaurar para as configurações de fábrica
 
 RESTORE-DEFAULTCFG::OLTID=10.1.10.26,PONID=NA-NA-2-1,ONUIDTYPE=MAC,ONUID=FHTT237de6d0:CTAG::;
------------------------------------------------------------------------------
+
 Logout
 
 LOGOUT:::CTAG::;
------------------------------------------------------------------------------
+
 ACESSO REMETO
 
 CFG-ONULOCALMANAGEINTERFACE::OLTID=10.171.0.39,PONID=NA-NA-8–3,
