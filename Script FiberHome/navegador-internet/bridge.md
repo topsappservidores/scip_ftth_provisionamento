@@ -22,7 +22,7 @@ show onu_ver slot [portasloid] pon [ponid]
 
 ## Adiciona da whitelist
 
-set whitelist phy_addr address ITBS0a772e9c password null action add slot [portaslotid] pon [ponid] onu [onuID] type HG260
+set whitelist phy_addr address ITBS0a772e9c password null action add slot [portaslotid] pon [ponid] onu [onuID] type [onutype]
 
 ## Configuração em bridge
 

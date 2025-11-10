@@ -1,6 +1,7 @@
 # 📁 Variáveis organizadas por categoria
 
 ## 👤 Cliente
+
 - `[nomeCliente]` – Nome completo do cliente
 - `[codCliente]` – Código do cliente
 - `[usuario]` – Login completo do cliente (ex: login@dominio.com.br)
@@ -9,6 +10,7 @@
 - `[senha64]` – Senha em criptografia base64
 
 ## 🏠 Endereço de Instalação
+
 - `[endInstLogradouro]` – Logradouro
 - `[endInstNumero]` – Número
 - `[endInstBairro]` – Bairro
@@ -18,12 +20,14 @@
 - `[endInstCep]` – CEP
 
 ## 🧾 Serviço
+
 - `[codServico]` – Código do serviço
 - `[codPlano]` – Código do plano
 - `[codServicoONU]` – Código do serviço ONU
 - `[servicecodX]` – Código de serviço adicional (X variável)
 
 ## 🔌 Equipamento ONU
+
 - `[onuID]` – ID da ONU
 - `[serial]` – Número de série da ONU
 - `[ssidpasswordserial]` – Serial da ONU usado na senha SSID
@@ -33,6 +37,7 @@
 - `[onutype]` – Tipo da ONU
 
 ## 🌐 Rede e Conectividade
+
 - `[ipgerencia]` – IP de gerenciamento
 - `[ipgw]` – IP Gateway
 - `[ftpip]` – IP FTP
@@ -44,6 +49,7 @@
 - `[gemport]` – GEM Port
 
 ## 📡 OLT e PON
+
 - `[nameolt]` – Identificação SSID/OLT
 - `[ponid]` – ID da PON
 - `[portaalias]` – Alias da porta PON
@@ -56,6 +62,7 @@
 - `[alias]` – Alias da PON
 
 ## ⚙️ Parâmetros e Perfil
+
 - `[profile]` – Perfil
 - `[perfil]` – Perfil (alternativo)
 - `[param1]`, `[param2]`, `[param3]` – Parâmetros diversos
@@ -66,5 +73,6 @@
 - `[xmlname]` – Nome do arquivo XML (ex: SERIAL.xml)
 
 ## 🔄 Outros
+
 - `[servicoPortaID]` – ID da porta do serviço
 - `[enter]` – Quebra de linha ou separador
