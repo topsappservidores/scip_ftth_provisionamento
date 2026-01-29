@@ -1,0 +1,19 @@
+interface gpon-onu_1/[portaslotid]/[portaid]:[onuID]
+name [usuario]
+description [usuario]
+sn-bind enable sn
+tcont 1 profile [profile]
+gemport 1 unicast tcont 1 dir both
+gemport 1 traffic-limit downstream [perfil]
+switchport mode hybrid vport 1
+service-port 1 vport 1 user-vlan [vlanID] vlan [vlanID]
+pon-onu-mng gpon-onu_[portaslotid]/[portaid]:[onuID]
+flow mode 1 tag-filter vid-filter untag-filter discard
+flow 1 priority 0 vid [vlanID]
+gemport 1 flow 1
+switchport-bind switch_0/1 iphost 1
+switchport-bind switch_0/1 veip 1
+dhcp-ip ethuni eth_0/1 from-onu
+dhcp-ip ethuni eth_0/2 from-onu
+dhcp-ip ethuni eth_0/3 from-onu
+dhcp-ip ethuni eth_0/4 from-onu
