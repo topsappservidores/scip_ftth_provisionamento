@@ -1,0 +1,11 @@
+[desprovisionar]
+conf
+interface gpon 0/[portaslotid]
+ont add [portaid] [onuID] sn-auth "[serial]" omci ont-lineprofile-id 1 ont-srvprofile-id 2 desc "[splitUsuario]"
+ont ipconfig [portaid] [onuID] pppoe vlan [portavlan] priority 5 user-account username "[usuario]" password "[senha]"
+ont internet-config [portaid] [onuID] ip-index 0
+ont wan-config [portaid] [onuID] ip-index 0 profile-id 1
+ont port route [portaid] [onuID] eth 1-4 enable
+quit
+service-port [servicoPortaID] vlan [portavlan] gpon 0/[portaslotid]/[portaid] ont [onuID] gemport 1 multi-service user-vlan [portavlan] tag-transform transparent inbound traffic-table index 17 outbound traffic-table index 18
+service-port desc [servicoPortaID] description "[nomeCliente]"
