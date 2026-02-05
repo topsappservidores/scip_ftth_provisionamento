@@ -63,7 +63,7 @@
 
 ## ⚙️ Parâmetros e Perfil
 
-- `[profile]` – Perfil
+- `[profile]` – Nome do Perfil configurado nos scripts de provisionamento 
 - `[perfil]` – Perfil (alternativo)
 - `[param1]`, `[param2]`, `[param3]` – Parâmetros diversos
 - `[ssidpassword]` – Senha SSID
