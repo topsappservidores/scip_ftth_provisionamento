@@ -8,10 +8,6 @@ ont internet-config [portaid] [onuID] ip-index 0
 ont wan-config [portaid] [onuID] ip-index 0 profile-id 0
 quit
 service-port [servicoPortaID] vlan [portavlan] gpon 0/[portaslotid]/[portaid] ont [onuID] gemport 1 multi-service user-vlan [portavlan] tag-transform translate inbound traffic-table index 17 outbound traffic-table index 18
-#service-port [servicoPortaID] vlan [portavlan] gpon 0/[portaslotid]/[portaid] ont [onuID] gem 1 multi-serv user-vlan [portavlan] tag trans
-#serv [servicoPortaID] inbound tra index 17 out tra index 18
 service-port desc [servicoPortaID] description "[nomeCliente]"
 save
-quit
-quit
 quit
