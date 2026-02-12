@@ -15,6 +15,7 @@ Os scripts estão organizados por fabricante e modelo. Atualmente, suportamos os
 - **Nokia**
 - **Parks**
 - **V-SOL**
+- **TP-Link**
 - **ZTE**
 
 Cada pasta contém scripts específicos para diferentes cenários, como configuração de ONUs em modo bridge, router, ou com suporte a Wi-Fi.

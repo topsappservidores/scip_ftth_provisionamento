@@ -1,3 +1,6 @@
+# Script Huawei – Slim Router
+
+```bash
 [desprovisionar]
 # O comando abaixo entra no modo de configuração global da OLT.
 conf
@@ -45,3 +48,4 @@ save
 
 # Encerra a conexão com a OLT.
 quit
+```

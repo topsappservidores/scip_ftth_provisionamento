@@ -1,3 +1,6 @@
+# Script Think – Slim Router
+
+```bash
 # 1. Entrar no modo de configuração global da OLT
 conf
 
@@ -52,3 +55,4 @@ save
 
 # 13. Sair do sistema
 quit
+```

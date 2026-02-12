@@ -1,3 +1,6 @@
+# Script TP-Link – Slim Router
+
+```bash
 [desprovisionar]
 conf
 interface gpon 0/[portaslotid]
@@ -12,3 +15,4 @@ service-port desc [servicoPortaID] description "[nomeCliente]"
 save
 quit
 quit
+```

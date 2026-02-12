@@ -1,3 +1,6 @@
+# Script ZTE – Slim Padrão Chamado
+
+```bash
 interface gpon-onu_1/4/3:9
 name arch-cto-09-ruralnet-reginaldo
 description arch-cto-09-ruralnet-reginaldo
@@ -17,3 +20,4 @@ dhcp-ip ethuni eth_0/1 from-onu
 dhcp-ip ethuni eth_0/2 from-onu
 dhcp-ip ethuni eth_0/3 from-onu
 dhcp-ip ethuni eth_0/4 from-onu
+```

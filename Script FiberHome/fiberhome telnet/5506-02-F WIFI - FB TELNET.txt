@@ -1,9 +1,0 @@
-cd onu
-set white phy_addr [serial] pas null ac add sl [portaslotid] p [portaid] o [onuID] ty 5506-02-F
-cd lan
-set wancfg sl [portaslotid] [portaid] [onuID] ind 1 mode inter ty r [portavlan] 0 nat en qos dis dis dsp pppoe pro dis [Usuario] [senha] null auto entries 3 fe1 fe2 ssid1
-apply wancfg slot [portaslotid] [portaid] [onuID]  
-apply wanbind slot [portaslotid] [portaid] [onuID]
-set wancfg  sl [portaslotid] [portaid] [onuID] ind 1 ip-stack-mode ipv4 ipv6-src-type dhcpv6 prefix-src-type delegate
-set wifi_serv_wlan slot [portaslotid] pon [portaid] onu [onuID] serv_no 1 index 1 ssid enable [ssidname] hide disable authmode wpa_psk/wpa2psk encrypt_type aes wpakey [ssidpassword] interval 0 radius_serv ipv4 192.168.1.18 port 1812 pswd 123456 wep_length 40bit key_index 1 wep_key 12345 12345 12345 12345 wapi_serv_addr 0.0.0.0 0 wifi_connect_num 32
-set wifi_serv_cfg slot [portaslotid] pon [portaid] onu [onuID] serv_no 1 wifi enable district brazil channel 0 standard 802.11bgn txpower 20 frequency 2.4ghz freq_bandwidth 20mhz
