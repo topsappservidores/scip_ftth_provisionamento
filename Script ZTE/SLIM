@@ -14,8 +14,8 @@ exit
 pon-onu-mng gpon-onu_1/[portaslotid]/[portaid]:[onuID]
 flow 1 priority 0
 gemport 1 flow 1
-wan-ip 1 mode pppoe username [splitUsuario] password [senha] vlan-profile [vlanID] host 1
-wan 1 service internet type route
+wan-ip 1 ipv4 mode pppoe username [splitUsuario] password [senha] vlan-profile [vlanID]
+#wan 1 service internet type route
 switchport-bind switch_0/1 iphost 1
 dhcp-ip ethuni eth_0/1 from-onu
 exit
