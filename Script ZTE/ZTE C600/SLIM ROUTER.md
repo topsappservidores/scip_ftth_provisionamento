@@ -26,6 +26,7 @@ veip 1
 dhcp-ip ethuni eth_0/1 from-onu
 exit
 
+exit
 write
 
 ```
