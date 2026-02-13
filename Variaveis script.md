@@ -66,6 +66,8 @@
 - `[profile]` – Nome do Perfil configurado nos scripts de provisionamento 
 - `[perfil]` – Perfil (alternativo)
 - `[param1]`, `[param2]`, `[param3]` – Parâmetros diversos
+- `[profileName]` - Parâmentro de configuração do serviço
+- `[profileName_2]` - Parâmentro de configuração do serviço II
 - `[ssidpassword]` – Senha SSID
 - `[ssidname]` – Nome SSID
 - `[admwebuser]` – Usuário de administração web
