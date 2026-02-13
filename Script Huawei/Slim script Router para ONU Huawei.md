@@ -38,7 +38,7 @@ quit
 # Essa linha conecta a VLAN do cliente (user-vlan) até a VLAN de Uplink (vlan), permitindo a comunicação com o concentrador (Mikrotik).
 # [servicoPortaID]: ID único da conexão na OLT (Ex: 1073).
 # gemport 1: Canal de tráfego dentro da fibra.
-service-port [servicoPortaID] vlan [portavlan] gpon 0/[portaslotid]/[portaid] ont [onuID] gemport 1 multi-service user-vlan [portavlan] tag-transform translate inbound traffic-table index 17 outbound traffic-table index 18
+service-port [servicoPortaID] vlan [portavlan] gpon 0/[portaslotid]/[portaid] ont [onuID] gemport 1 multi-service user-vlan [portavlan] tag-transform translate inbound traffic-table index [profileName] outbound traffic-table index [profileName_2]
 
 # Adiciona uma descrição à Service Port criada para facilitar a identificação futura (Ex: Nome do Cliente).
 service-port desc [servicoPortaID] description "[nomeCliente]"
