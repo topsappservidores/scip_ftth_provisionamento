@@ -45,7 +45,7 @@ quit
 # gemport 1: Deve casar com o Line Profile 1
 # traffic-table: Define a velocidade (Plano do cliente).
 # Index 17 (Upload) e 18 (Download) devem existir previamente na OLT.
-service-port [servicoPortaID] vlan [portavlan] gpon 0/[portaslotid]/[portaid] ont [onuID] gemport 1 multi-service user-vlan [portavlan] tag-transform translate inbound traffic-table index 17 outbound traffic-table index 18
+service-port [servicoPortaID] vlan [portavlan] gpon 0/[portaslotid]/[portaid] ont [onuID] gemport 1 multi-service user-vlan [portavlan] tag-transform translate inbound traffic-table index [profileName] outbound traffic-table index [profileName_2]
 
 # 11. Adicionar descrição ao fluxo para identificação visual
 service-port desc [servicoPortaID] description "[nomeCliente]"
